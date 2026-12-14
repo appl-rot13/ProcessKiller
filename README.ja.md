@@ -1,5 +1,7 @@
 [English](README.md) | [日本語](README.ja.md)
 
+***本リポジトリは [CSharpTools](../../../CSharpTools) に移動しました。***
+
 # Process Killer
 
 定期的に指定したプロセスを強制終了するツール。
